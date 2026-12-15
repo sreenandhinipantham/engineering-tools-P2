@@ -41,7 +41,7 @@ def test_notification_missing_api_key_raises(monkeypatch, empty_repo):
     # 2. Instantiate service = PaymentService(empty_repo)
     # 3. with pytest.raises(MissingApiKeyError):
     #        service.send_payment_notification("alice.epita", 1000, "Coffee")
-    pass
+
 
 
     monkeypatch.delenv("CAMPUSPAY_API_KEY", raising=False)
